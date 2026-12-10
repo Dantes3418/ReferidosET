@@ -1,5 +1,5 @@
 // ===== CONFIGURACIÓN =====
-const API = 'https://script.google.com/macros/s/AKfycbyOOThHmI5SoqHaO6zAfdjjraYIC85Xm40T9TAUGa5sOOJRS7rKI8HFRZARhuQUq1j3Ng/exec';
+const API = 'https://script.google.com/macros/s/AKfycbyXOui_tuQNJkd4MTU_2Vv0XAjeWjbp9OmqMWCU87e6YJyLT3T0Pl72UY6kledhplqtTg/exec';
 // Estados (el texto guardado en la hoja) · color · nombre que se ve en pantalla
 const ESTADOS = ['CON COBERTURA', 'SIN COBERTURA', 'SIN COB. EN ESPERA...', 'FIN DE MES', 'SIGUIENTE MES', 'CERRADO'];
 const PLANES = ['Simple', 'Doble', 'Triple'];
